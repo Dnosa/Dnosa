@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Destiny Nosa  
 
 🎓 Electronic Engineering student at Maynooth University (Ireland).  
-⚡ Interests: Embedded Systems | AI/ML | Cloud Computing | Software Development.  
+⚡ Interests: Embedded Systems | AI/ML | Quant trading | Software Development.  
 🏃 Sprinter & Basketball player | Always learning & building.  
 
 ## 🔧 Technologies & Tools
@@ -13,6 +13,7 @@
 
 ## 📂 Projects
 - [AI Spam Classifier](link-to-repo) → Machine learning model to classify spam vs ham messages.   
+
 
 ## 🌍 Connect
 - LinkedIn: www.linkedin.com/in/dn03
