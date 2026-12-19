@@ -13,7 +13,8 @@
 
 ## 📂 Projects
 - [AI Spam Classifier](link-to-repo) → Machine learning model to classify spam vs ham messages.   
-
+- Pre-teen safety smartwatch
+- Verilog Calculator
 
 ## 🌍 Connect
 - LinkedIn: www.linkedin.com/in/dn03
